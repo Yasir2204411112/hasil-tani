@@ -1,0 +1,21 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "provider": {
+    "omniroute": {
+      "npm": "@ai-sdk/openai-compatible",
+      "name": "OmniRoute",
+      "options": {
+        "baseURL": "http://43.157.212.118:20128/v1",
+        "apiKey": "sk-79e312571200a760-4c74c5-41e9568b"
+      },
+      "models": {
+        "agy/gemini-3.6-flash-high": {
+          "name": "agy/gemini-3.6-flash-high"
+        },
+        "antigravity/gemini-3.6-flash-high": {
+          "name": "antigravity/gemini-3.6-flash-high"
+        }
+      }
+    }
+  }
+}
